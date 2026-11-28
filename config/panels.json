@@ -1,0 +1,10 @@
+{
+  "product": "Monster Hunter Wilds Trainer",
+  "build": "1.9.1",
+  "panels": [
+    "resources",
+    "character",
+    "world"
+  ],
+  "apply": "on-toggle"
+}
