@@ -1,0 +1,16 @@
+# packing notes
+
+01 mirror 1.9.1 ff7b
+02 patch 1.9.1 1d1f
+03 verify 1.9.1 a355
+04 cut 1.9.1 b494
+05 stage 1.9.1 5f4b
+06 tag 1.9.1 3ea8
+07 upload 1.9.1 be1d
+08 mirror 1.9.1 150c
+09 patch 1.9.1 74d0
+10 verify 1.9.1 8f36
+11 cut 1.9.1 f312
+12 stage 1.9.1 27c2
+13 tag 1.9.1 654e
+14 upload 1.9.1 2742
